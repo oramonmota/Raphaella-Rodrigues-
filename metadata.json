@@ -1,0 +1,6 @@
+{
+  "name": "Raphaella Rodrigues — Clínica de Estética Avançada",
+  "description": "Dra. Raphaella Rodrigues (COREN 683070), especialista em saúde e estética. Beleza realçada com naturalidade e precisão em Petrolina e Caruaru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
